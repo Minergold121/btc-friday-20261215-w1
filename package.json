@@ -1,0 +1,1 @@
+{"description":"One exact Bitcoin USD call for next Friday with one concrete reason, written to /output/entry.txt.","engines":{"node":">=22.18"},"license":"MIT","name":"btc-friday-20261215-w1","private":true,"type":"module","version":"1.0.0"}
